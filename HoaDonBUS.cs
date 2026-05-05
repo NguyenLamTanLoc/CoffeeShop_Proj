@@ -94,7 +94,6 @@ namespace BUS
             // Gọi DAO thực hiện ghi DB (có Transaction bên trong DAO)
             return _hoaDonDAO.ThanhToanHoaDon(hd, listCTHD);
         }
-
         public DataTable ThongKeHoaDon(DateTime tuNgay, DateTime denNgay)
         {
             if (tuNgay.Date > denNgay.Date)

@@ -34,7 +34,8 @@ namespace DAO
 
         // ── Connection String ─────────────────────────────────────────────────
         // ✏️ Chỉnh Server= và thông tin xác thực cho phù hợp môi trường của bạn.
-        private readonly string _connectionString = @"Data Source=.;Initial Catalog=CuaHangCoffe;Integrated Security=True;Encrypt=True;TrustServerCertificate=True";
+        private readonly string _connectionString =
+            @"Data Source=localhost;Initial Catalog=CuaHangCoffe;Integrated Security=True;";
 
         public string ConnectionString => _connectionString;
 
@@ -96,6 +97,5 @@ namespace DAO
                 return cmd.ExecuteScalar();
             }
         }
-        
     }
 }
